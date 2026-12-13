@@ -22,7 +22,7 @@
   },
   "dependencies": {
     "convex": "^1.46.0",
-    "convex-helpers": "^0.1.128",
+    "convex-helpers": "^0.1.132",
     "csv-parse": "^7.0.3",
     "exceljs": "^4.4.0",
     "maplibre-gl": "^6.13.0",
