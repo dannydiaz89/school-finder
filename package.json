@@ -21,7 +21,7 @@
     "import": "tsx scripts/import.ts"
   },
   "dependencies": {
-    "convex": "^1.46.0",
+    "convex": "^1.48.0",
     "convex-helpers": "^0.1.128",
     "csv-parse": "^7.0.3",
     "exceljs": "^4.4.0",
